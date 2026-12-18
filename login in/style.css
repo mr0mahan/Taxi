@@ -1,0 +1,52 @@
+
+@media (max-width:425px) {
+    .login {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        position: absolute;
+        top: 300px;
+        left: 140px;
+    }
+    .login .login-box {
+        height: 113px;
+        width: 112px;
+        position: absolute;
+        top: -14px;
+        animation: spin 1s linear infinite;
+        box-sizing: border-box;
+        border-radius: 50%;
+        border: 4px solid #ECE8DA;
+        border-top: 4px solid #F5B700;
+    }
+    @keyframes spin {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+    .login .login-image {
+        width: 86px;
+        height: 86px;
+        background-color: #F5B700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+
+    }
+    .login .login-image img {
+        width: 45px;
+        height: 45px;
+    }
+    .login .login-text span{
+        font-size: 14px;
+        font-family: Vazirmatn;
+        color: #5B5F66;
+    }
+}
