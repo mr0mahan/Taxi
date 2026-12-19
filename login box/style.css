@@ -1,0 +1,42 @@
+@media (max-width:425px){
+*{
+    padding: 0;
+    margin: 0;
+}
+
+    .login {}
+    .login .login-text{
+        display: flex;
+        gap: 14px;
+}
+    .login .login-text .image{}
+    .login .login-text .image img{
+        width: 40px;
+        height: 45px;
+    }
+    .login .login-text .text{
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+    }
+    .login .login-text .text p{
+        font-size: 22px;
+        color: #17181C;
+        font-weight: bold;
+    }
+    .login .login-text .text span{
+        font-size: 14px;
+        color: #5b5f66;
+        font-weight: normal;
+    }
+    .login .login-button{
+       display: flex;
+       flex-direction: column;
+    }
+    .login .login-button .button{}
+    .login .login-button .button label#num{}
+    .login .login-button .button input#num{}
+    .login .login-button .button input{}
+    .login .login-button .button label{}
+    .login .login-button .button a{}
+}
