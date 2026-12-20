@@ -52,7 +52,7 @@ list.addEventListener('click', (e) => {
 
 // معرفی راننده جدید
 document.getElementById('addDriverBtn').addEventListener('click', () => {
-  location.href = '/admin/drivers/new';
+  location.href = 'driv-interdus.html';
 });
 
 // خروج

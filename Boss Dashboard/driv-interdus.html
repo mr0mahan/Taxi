@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/driv-interdus.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+</head>
+<body>
+
+
+<main class="app">
+
+  <div class="top">
+    <button class="back" id="backBtn" type="button" aria-label="بازگشت">
+      <img src="img/arrow_transparent.png" alt="">
+    </button>
+    <h1>معرفی راننده</h1>
+  </div>
+
+  <!-- فرم -->
+  <form id="form" novalidate style="display:flex;flex-direction:column;gap:16px">
+    <div class="photo-wrap">
+      <button class="photo" id="photoBtn" type="button" aria-label="افزودن عکس راننده">
+        <img id="photoPreview" alt="">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#17181C" stroke-width="1.7"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>
+        </svg>
+      </button>
+      <input class="sr-only" id="photoInput" type="file" accept="image/*" tabindex="-1">
+      <span class="hint">عکس راننده</span>
+    </div>
+
+    <div class="row">
+      <label class="field"><span>نام</span>
+        <input name="firstName" placeholder="علی" autocomplete="off">
+        <small class="err">نام را وارد کن</small></label>
+      <label class="field"><span>نام خانوادگی</span>
+        <input name="lastName" placeholder="رضایی" autocomplete="off">
+        <small class="err">نام خانوادگی را وارد کن</small></label>
+    </div>
+
+    <label class="field"><span>شماره تلگرام</span>
+      <input name="telegram" type="tel" inputmode="tel" placeholder="۰۹۱۲ ۰۰۰ ۰۰۰۰">
+      <small class="err">شماره‌ی معتبر وارد کن (مثل ۰۹۱۲۰۰۰۰۰۰۰)</small></label>
+
+    <label class="field"><span>شماره تماس برای مسافران</span>
+      <input name="contact" type="tel" inputmode="tel" placeholder="۰۹۱۲ ۰۰۰ ۰۰۰۰">
+      <small class="err">شماره‌ی معتبر وارد کن (مثل ۰۹۱۲۰۰۰۰۰۰۰)</small></label>
+
+    <label class="field"><span>نوع ماشین</span>
+      <input name="car" placeholder="مثلاً پژو ۲۰۶" autocomplete="off">
+      <small class="err">نوع ماشین را وارد کن</small></label>
+
+    <button class="btn-primary" id="submitBtn" type="submit">ثبت راننده</button>
+  </form>
+
+  <!-- نتیجه -->
+  <section class="done" id="done" aria-live="polite">
+    <div class="done-card">
+      <div class="done-head">
+        <div class="check" aria-hidden="true">✓</div>
+        <div>
+          <div class="done-title">راننده ثبت شد</div>
+          <div class="note">لینک رو براش بفرست تا رمزش رو تعیین کنه</div>
+        </div>
+      </div>
+      <div class="link" id="setupLink"></div>
+      <button class="btn-dark" id="copyBtn" type="button">کپی لینک</button>
+      <div class="note">راننده با زدن روی این لینک، رمز دلخواهش رو وارد می‌کنه و دفعه‌ی بعد با همون رمز به‌عنوان راننده وارد می‌شه.</div>
+    </div>
+    <button class="btn-outline" id="againBtn" type="button">معرفی راننده‌ی دیگه</button>
+  </section>
+
+</main>
+
+
+    <script src="js/driv-interdus.js"></script>
+    
+</body>
+</html>
