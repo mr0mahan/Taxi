@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود مدیریت</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <main class="login">
+
+        <!-- مرحله ۱: شماره موبایل -->
+        <section id="stepPhone" class="step">
+            <header class="head">
+                <img src="img/logo.svg" alt="" class="logo">
+                <div>
+                    <h1>ورود مدیریت</h1>
+                    <p class="sub">فقط با شماره‌ی مجاز وارد می‌شی</p>
+                </div>
+            </header>
+
+            <label class="label" for="phone">شماره موبایل مدیر</label>
+            <input id="phone" class="field" type="tel" inputmode="numeric" autocomplete="tel"
+                   placeholder="۰۹۱۲ ۰۰۰ ۰۰۰۰" dir="ltr">
+            <p class="hint" id="phoneHint">فقط یک شماره‌ی مجاز می‌تونه وارد پنل مدیریت بشه.</p>
+
+            <button class="btn-primary" id="sendCodeBtn" type="button">دریافت کد تأیید</button>
+        </section>
+
+        <!-- مرحله ۲: کد تأیید -->
+        <section id="stepCode" class="step" hidden>
+            <header class="head">
+                <img src="img/logo.svg" alt="" class="logo">
+                <div>
+                    <h1>ورود مدیریت</h1>
+                    <p class="sub">کد تأیید رو وارد کن</p>
+                </div>
+            </header>
+
+            <div class="box">
+                <p class="box-title">کد ۵ رقمی که پیامک شد رو وارد کن</p>
+                <div class="otp" id="otp" dir="ltr"></div>
+                <p class="hint" id="timerText"></p>
+                <button class="link" id="resendBtn" type="button" hidden>ارسال مجدد کد</button>
+                <p class="demo" id="demoHint" hidden></p>
+                <p class="error" id="codeError" role="alert" hidden></p>
+            </div>
+
+            <button class="btn-primary" id="verifyBtn" type="button">تأیید و ورود</button>
+            <button class="btn-outline" id="backBtn" type="button">ویرایش شماره</button>
+        </section>
+
+    </main>
+    <script src="js/login.js"></script>
+</body>
+</html>
