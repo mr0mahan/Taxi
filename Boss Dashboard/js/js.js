@@ -47,7 +47,7 @@ function renderDrivers() {
 list.addEventListener('click', (e) => {
   const btn = e.target.closest('button[data-driver-id]');
   if (!btn) return;
-  location.href = '/admin/drivers/' + btn.dataset.driverId + '/report';
+  location.href = 'info.html' // + btn.dataset.driverId + '/report';
 });
 
 // معرفی راننده جدید

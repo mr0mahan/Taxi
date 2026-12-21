@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>info driver</title>
+    <link rel="stylesheet" href="css/info.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+</head>
+<body>
+    
+    <main class="app">
+        <div class="top">
+            <button class="back" id="backBtn" type="button" aria-label="بازگشت">
+                <img src="img/arrow_transparent.png" alt="">
+            </button>
+            <h1>گزارش راننده</h1>
+        </div>
+
+         <div class="card driver">
+            <div class="avatar" id="avatar"></div>
+            <div>
+                <div class="name" id="dName"></div>
+                <div class="meta" id="dMeta"></div>
+            </div>
+        </div>
+
+        <form id="filters" novalidate>
+            <div class="dates">
+                <label class="field" id="fromField"><span>از تاریخ</span>
+                <input id="from" type="date">
+                <small class="err">تاریخ را مثل ۱۴۰۵/۰۹/۰۱ وارد کن</small></label>
+                <label class="field" id="toField"><span>تا تاریخ</span>
+                <input id="to" type="date">
+                <small class="err">تاریخ را مثل ۱۴۰۵/۰۹/۲۹ وارد کن</small></label>
+            </div>
+            <button class="btn-primary" type="submit">دریافت گزارش</button>
+        </form>
+
+        <div class="tiles">
+            <div class="tile"><span class="label">کل سرویس‌ها تا امروز</span><span class="value" id="total"></span></div>
+            <div class="tile"><span class="label">سرویس در این بازه</span><span class="value" id="inRange"></span></div>
+        </div>
+
+        <h2>سرویس‌ها به تفکیک تاریخ</h2>
+        <div id="list" aria-live="polite"></div>
+    </main>
+
+
+    <script src="js/info.js"></script>
+
+</body>
+</html>

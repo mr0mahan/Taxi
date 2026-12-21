@@ -4,7 +4,6 @@
     --color-muted:      #5B5F66;
     --color-line:       #ECE8DA;
     --color-line-strong:#D8D5C8;
-    --color-bg:         #FAFAF7;
     --color-field:      #F3F2EE;
     --color-error:      #D93025;
 }
@@ -13,12 +12,11 @@ body {
     margin: 0;
     font-family: 'Vazirmatn', system-ui, sans-serif;
     color: var(--color-ink);
-    background: #fff;
 }
 button, input { font-family: inherit; }
 button { cursor: pointer; }
 
-.login { max-width: 390px; margin: 0 auto; padding: 28px 20px; }
+.login { max-width: 425px; margin: 0 auto; padding: 28px 20px; }
 .step { display: flex; flex-direction: column; gap: 16px; }
 .step[hidden] { display: none; }
 
